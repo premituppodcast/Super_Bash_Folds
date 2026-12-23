@@ -1,0 +1,70 @@
+{
+  "$schema": "../fighter.schema.json",
+  "schemaVersion": 1,
+  "status": "draft",
+  "id": "sib27-baller",
+  "kind": "2d",
+  "order": 100,
+  "identity": {
+    "displayName": "SIB27 Baller",
+    "archetype": "High-School Baller",
+    "playstyle": "Aggressive close-range with gym-wood power and orange-gold flair",
+    "colors": {
+      "primary": "#FF4D1C",
+      "secondary": "#FFE14A",
+      "accent": "#241028"
+    }
+  },
+  "gameplay": {
+    "size": {
+      "width": 64,
+      "height": 80
+    },
+    "spriteReferenceHeight": 128,
+    "weight": 100,
+    "dash": 1.6,
+    "dashFrames": 9,
+    "run": 1.55,
+    "air": 0.95,
+    "gravity": 0.09,
+    "fall": 1.9,
+    "fastFall": 2.7,
+    "jump": 2.55,
+    "doubleJump": 2.3,
+    "jumpSquat": 4,
+    "shortHop": 0.65,
+    "reach": 1.1,
+    "specials": {
+      "neutral-special": {
+        "label": "Orange Dunk",
+        "damage": 10
+      },
+      "side-special": {
+        "label": "Locker Rush",
+        "damage": 12
+      },
+      "up-special": {
+        "label": "Gym Hop",
+        "damage": 8
+      },
+      "down-special": {
+        "label": "Ink Block",
+        "damage": 6,
+        "counters": true
+      }
+    }
+  },
+  "visual": {
+    "sourceFacing": "right",
+    "attribution": "SIB27 brand assets — Staten Island high-school ballers",
+    "sourcePage": "https://github.com/premituppodcast/Super_Bash_Folds",
+    "license": {
+      "id": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "effects": {
+    "materials": {},
+    "traits": ["baller"]
+  }
+}
