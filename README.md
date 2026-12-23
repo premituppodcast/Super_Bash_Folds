@@ -1,4 +1,8 @@
-# Super Bash Folds
+# Super Bash Folds (SIB27 Ballers edition)
+
+> **Forked for SIB27** — Staten Island high-school ballers platform fighter.
+> Palette: hot orange `#FF4D1C` / gold `#FFE14A` / ink `#241028` / hoop pink `#FF4D8D` / gym wood `#C47A12`.
+> Draft fighter pack: `fighters/sib27-baller/`.
 
 <p align="center">
   <strong>An open-source platform fighter where fighters and stages are portable content packs.</strong>
@@ -51,6 +55,8 @@ The highest-priority goal is a flagship original fighter with a complete,
 purpose-built animation set. Artists, animators, game designers, developers,
 and playtesters are all welcome.
 
+**SIB27 notes:** Draft `sib27-baller` fighter added. Next steps: drop in sprite sheets / animations matching the locker-room/gym/train/football vibe, run `npm run fighter:build -- sib27-baller`, set status to `ready`, and add more baller characters + stages.
+
 ## Project origin
 
 The initial game engine, content-pack tooling, public website, documentation,
@@ -58,6 +64,8 @@ generated interface art, and launch video edit were produced with
 **GPT-5.6-Sol**, directed, tested, and reviewed by Swarek. The project is now an
 open foundation: new community work is credited through Git history and asset
 provenance records.
+
+This fork is customized for SIB27 high-school ballers.
 
 ## Play or run locally
 
@@ -67,7 +75,7 @@ Play the hosted build at
 To run the project locally, install Node.js 20.19+ or 22.12+:
 
 ```sh
-git clone https://github.com/Swarek/Super_Bash_Folds.git
+git clone https://github.com/premituppodcast/Super_Bash_Folds.git
 cd Super_Bash_Folds
 npm ci
 npm run dev
