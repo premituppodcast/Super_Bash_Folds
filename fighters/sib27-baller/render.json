@@ -1,0 +1,10 @@
+{
+  "displayName": "SIB27 Baller",
+  "author": "SIB27",
+  "sourcePage": "https://github.com/premituppodcast/Super_Bash_Folds",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceFacing": "right",
+  "slotProfile": "platform-fighter",
+  "notes": "Draft placeholder. Replace with actual SIB27 sprite sheets / animations (orange #FF4D1C, gold #FFE14A, ink #241028 palette)."
+}
